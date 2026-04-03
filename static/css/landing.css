@@ -8,19 +8,34 @@
     grid-template-columns: unset !important;
     align-items: unset !important;
     gap: unset !important;
-    max-width: 900px;
-    margin: 0 auto;
     padding: 4rem 2rem 2rem;
     text-align: center;
-}
-
-.hero-visual {
-    display: none !important;
 }
 
 .hero-inner {
     max-width: 900px;
     margin: 0 auto;
+    text-align: center;
+}
+
+.hero-title {
+    text-align: center !important;
+    max-width: 100%;
+}
+
+.hero-subtitle {
+    text-align: center !important;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-actions {
+    justify-content: center !important;
+}
+
+.hero-visual {
+    display: none !important;
 }
 
 /* Badge */
@@ -229,6 +244,70 @@
 /* Hide old hero, mock, features, cta from base style.css */
 .hero-inner > *:not(.hero-badge, .hero-title, .hero-subtitle, .hero-actions, .dashboard-mock) {
     display: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Video Modal                                                         */
+/* ------------------------------------------------------------------ */
+
+.video-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-modal.modal-open {
+    display: flex;
+}
+
+.video-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.video-modal-content {
+    position: relative;
+    z-index: 1;
+    width: 90vw;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.video-modal-content iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-modal-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    z-index: 2;
+    width: 32px;
+    height: 32px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.video-modal-close:hover {
+    background: rgba(0, 0, 0, 0.85);
 }
 
 /* ------------------------------------------------------------------ */
