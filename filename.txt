@@ -1,0 +1,134 @@
+╭─── Claude Code v2.1.89 ──────────────────────────────────────────────────────╮
+│                                                    │ Tips for getting        │
+│                    Welcome back!                   │ started                 │
+│                                                    │ Run /init to create a … │
+│                       ▐▛███▜▌                      │ ─────────────────────── │
+│                      ▝▜█████▛▘                     │ Recent activity         │
+│                        ▘▘ ▝▝                       │ No recent activity      │
+│                                                    │                         │
+│           Sonnet 4.6 · API Usage Billing           │                         │
+│  D:\LearnClaudeYT\expense-tracker\expense-tracker  │                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+! git push origin main                                                          
+  ⎿  error: src refspec main does not match any
+     error: failed to push some refs to 'https://github.com/Pollob-Kumar/cl
+     audeCode-practice-spendly.git'
+
+! git branch                                                                    
+  ⎿  * master
+
+! git branch main master                                                        
+  ⎿  (Bash completed with no output)
+
+! git branch                                                                    
+  ⎿    main
+     * master
+
+! git checkout main                                                             
+  ⎿  Switched to branch 'main'
+
+! git branch                                                                    
+  ⎿  * main
+       master
+
+! git push origin main                                                          
+  ⎿  To https://github.com/Pollob-Kumar/claudeCode-practice-spendly.git
+      * [new branch]      main -> main
+
+❯ what does this project do?                                                    
+
+● Let me read the project files to understand what it does.
+
+  Read 1 file (ctrl+o to expand)
+
+● This is Spendly — a Flask-based expense tracker application, currently in a
+  scaffolded/learning state. Here's what it has:
+
+  Implemented:
+  - Landing page (/)
+  - Register page (/register)
+  - Login page (/login)
+
+  Placeholder routes (marked as future steps for students to implement):
+  - Logout (/logout)
+  - User profile (/profile)
+  - Add expense (/expenses/add)
+  - Edit expense (/expenses/<id>/edit)
+  - Delete expense (/expenses/<id>/delete)
+
+  It has a database/ directory with a db.py module, static CSS/JS files, and
+  templates for the UI. The project appears to be set up as a guided learning
+  exercise where features are built incrementally across steps. The remote repo
+  is at https://github.com/Pollob-Kumar/claudeCode-practice-spendly.
+
+❯ what tech stack does this project use?                                        
+
+● Backend:
+  - Flask 3.1.3 — Python web framework
+  - Werkzeug 3.1.6 — WSGI toolkit (Flask dependency)
+
+  Database:
+  - A database/db.py module (let me check what DB driver it uses)
+
+  Testing:
+  - pytest 8.3.5 + pytest-flask 1.3.0
+
+  Frontend:
+  - Static CSS/JS (style.css, main.js)
+  - Jinja2 HTML templates (base.html, landing.html, login.html, register.html)
+
+  Read 1 file (ctrl+o to expand)
+
+● Updated on the database:
+
+  Database:
+  - SQLite (planned — db.py is a placeholder skeleton). The app is not yet
+  connected to a real database.
+
+  So the full stack is essentially:
+
+  - Flask (backend, partially scaffolded)
+  - SQLite (database, not yet implemented)
+  - Vanilla HTML/CSS/JS + Jinja2 (frontend)
+  - pytest (testing)
+
+❯ explain the project structure to me.                                          
+
+● expense-tracker/
+  ├── app.py                 # Flask app — routes for landing, login, register +
+   placeholders
+  ├── requirements.txt       # Python dependencies (flask, werkzeug, pytest,
+  pytest-flask)
+  ├── .gitignore             # Ignores venv/, __pycache__, etc.
+  ├── database/
+  │   ├── __init__.py        # Makes this a Python package
+  │   └── db.py              # SQLite setup — placeholder (get_db, init_db,
+  seed_db skeleton)
+  ├── templates/
+  │   ├── base.html           # Base layout template shared by all pages
+  │   ├── landing.html        # Home/landing page
+  │   ├── login.html          # User login form
+  │   └── register.html       # User registration form
+  ├── static/
+  │   ├── css/
+  │   │   └── style.css       # Custom styles
+  │   └── js/
+  │       └── main.js         # Custom client-side scripts
+  └── venv/                   # Python virtual environment
+
+  How it works:
+
+  - app.py is the entry point. It wires up Flask routes that render templates.
+  Most of the functionality (auth, expenses) is stubbed out as placeholders for
+  students to implement across incremental steps.
+  - templates/ uses Jinja2 inheritance — base.html provides the shared HTML
+  shell, and landing.html/login.html/register.html extend it with page-specific
+  content.
+  - static/ holds frontend assets (CSS and JS).
+  - database/ is a package where db.py will eventually provide SQLite connection
+   helpers (get_db(), init_db(), seed_db()), but it's currently an empty
+  skeleton.
+
+❯ /exit                                                                         
+  ⎿  Bye!
