@@ -1,0 +1,244 @@
+/* ------------------------------------------------------------------ */
+/* Hero                                                                */
+/* ------------------------------------------------------------------ */
+
+/* Override old style.css hero grid layout */
+.hero {
+    display: block !important;
+    grid-template-columns: unset !important;
+    align-items: unset !important;
+    gap: unset !important;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 4rem 2rem 2rem;
+    text-align: center;
+}
+
+.hero-visual {
+    display: none !important;
+}
+
+.hero-inner {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Badge */
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #e9f7ef;
+    color: #1a472a;
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.35rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 1.5rem;
+}
+
+.badge-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2e7d51;
+}
+
+/* Heading */
+.hero-title {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    margin-bottom: 1.25rem;
+}
+
+.hero-title-accent {
+    color: #4a9b74;
+}
+
+/* Subtitle */
+.hero-subtitle {
+    font-size: 1.1rem;
+    color: #6b7280;
+    line-height: 1.65;
+    max-width: 600px;
+    margin: 0 auto 2.25rem;
+}
+
+/* Buttons */
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.hero-btn-primary {
+    display: inline-block;
+    background: #111;
+    color: #fff;
+    padding: 0.85rem 2rem;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.hero-btn-primary:hover {
+    background: var(--accent);
+}
+
+.hero-btn-secondary {
+    display: inline-block;
+    background: #111;
+    color: #fff;
+    padding: 0.85rem 2rem;
+    border-radius: var(--radius-md);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.hero-btn-secondary:hover {
+    background: var(--accent);
+}
+
+/* Dashboard mock */
+.dashboard-mock {
+    background: #f8f7f4;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    text-align: left;
+}
+
+/* Topbar dots */
+.mock-topbar {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 1rem;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.dot-red { background: #e8a0a0; }
+.dot-yellow { background: #e2c97e; }
+.dot-green { background: #95c5b2; }
+
+/* KPI row */
+.mock-kpi-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.mock-kpi {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.kpi-label {
+    font-size: 0.8rem;
+    color: var(--ink-faint);
+    font-weight: 500;
+}
+
+.kpi-value {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+}
+
+.kpi-trend {
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+
+.trend-up { color: #c0392b; }
+.trend-remaining { color: #2e7d51; }
+
+.kpi-sub {
+    font-size: 0.78rem;
+    color: var(--ink-faint);
+}
+
+/* Charts section */
+.mock-charts-section {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.25rem;
+}
+
+.chart-row {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.6rem;
+}
+
+.chart-row:last-child {
+    margin-bottom: 0;
+}
+
+.chart-label {
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+    font-weight: 500;
+}
+
+.chart-bar-track {
+    height: 8px;
+    background: var(--border-soft);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.chart-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--accent);
+}
+
+.chart-bar-2 { background: var(--accent-2); }
+.chart-bar-3 { background: #6c63b8; }
+
+/* ------------------------------------------------------------------ */
+/* Remove hero styles from style.css to avoid conflicts              */
+/* ------------------------------------------------------------------ */
+
+/* Hide old hero, mock, features, cta from base style.css */
+.hero-inner > *:not(.hero-badge, .hero-title, .hero-subtitle, .hero-actions, .dashboard-mock) {
+    display: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Responsive                                                          */
+/* ------------------------------------------------------------------ */
+
+@media (max-width: 600px) {
+    .hero { padding: 2.5rem 1rem 1.5rem; }
+
+    .hero-actions { flex-direction: column; align-items: center; }
+
+    .mock-kpi-row { grid-template-columns: 1fr; }
+}
